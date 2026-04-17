@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fuga do Chinelo</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0b0f2a, #1c2b5a);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: #111a3a;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+h2 {
+    color: #00e676;
+}
+
+button {
+    background: #00c853;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00e676;
+    transform: scale(1.05);
+}
+
+ul {
+    text-align: left;
+}
+
+/* MENU */
+nav {
+    text-align: center;
+    padding: 10px;
+}
+
+/* VERIFICAÇÃO DE IDADE */
+.verificacao {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000000d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.box {
+    background: #111a3a;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.box input {
+    padding: 10px;
+    margin-top: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- 🔞 TELA DE IDADE -->
+<div id="verificacao" class="verificacao">
+    <div class="box">
+        <h2>🔞 Verificação de Idade</h2>
+        <p>Digite sua idade:</p>
+        <input type="number" id="idadeInput" placeholder="Sua idade">
+        <br><br>
+        <button onclick="verificarIdade()">Entrar</button>
+    </div>
+</div>
+
+<!-- MENU -->
+<nav>
+    <a href="contato.html">Contato</a>
+    <a href="atualizacoes.html">Atualizações</a>
+    <a href="mecanicas.html">Mecânicas</a>
+    <a href="jogar.html">Jogar</a>
+</nav>
+
+<header>
+    <h1>🩴 Fuga do Chinelo</h1>
+    <p>Fuja da sua mãe e sobreviva o máximo possível!</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+    <h2>🎮 Visão Geral</h2>
+    <p><strong>Gênero:</strong> Endless Runner / Ação</p>
+    <p><strong>Plataforma:</strong> Web (Construct 3)</p>
+    <p><strong>Público-alvo:</strong> Jovens e adolescentes</p>
+    <p>
+    Você controla João Vitor, um adolescente que precisa fugir do chinelo da mãe.
+    </p>
+</div>
+
+<div class="card">
+    <h2>⚙️ Mecânicas do Jogo</h2>
+    <ul>
+        <li>Correr automaticamente</li>
+        <li>Pular e desviar</li>
+        <li>Coletar itens</li>
+    </ul>
+</div>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+function verificarIdade() {
+    let idade = document.getElementById("idadeInput").value;
+    idade = parseInt(idade);
+
+    if (isNaN(idade)) {
+        alert("Digite uma idade válida!");
+        return;
+    }
+
+    if (idade < 12) {
+        alert("Você não pode acessar o site!");
+        window.location.href = "https://google.com";
+    } else {
+        document.getElementById("verificacao").style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>

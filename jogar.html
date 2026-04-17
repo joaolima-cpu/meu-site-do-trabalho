@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jogar - Fuga do Chinelo</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>🩴 Jogar</h1>
+    <p>Divirta-se fugindo do chinelo!</p>
+</header>
+
+<nav style="text-align:center; padding:10px;">
+    <a href="site certo.html">voltar</a> |
+</nav>
+
+<div class="container">
+
+<div class="card jogo-grande">
+
+    <div class="topo-jogo">
+        <h2>🎮 Jogo</h2>
+        <button onclick="fullscreen()">⛶ Tela Cheia</button>
+    </div>
+
+    <iframe id="gameFrame" src="jogo da chinela (3)/index.html"></iframe>
+
+</div>
+
+</div>
+
+<script>
+function fullscreen() {
+    let iframe = document.getElementById("gameFrame");
+
+    if (iframe.requestFullscreen) {
+        iframe.requestFullscreen();
+    } else if (iframe.webkitRequestFullscreen) {
+        iframe.webkitRequestFullscreen();
+    } else if (iframe.msRequestFullscreen) {
+        iframe.msRequestFullscreen();
+    }
+}
+</script>
+
+</body>
+</html>

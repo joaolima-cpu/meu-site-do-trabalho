@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #0b0f2a, #1c2b5a);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: #111a3a;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.menu {
+    text-align: center;
+    padding: 15px;
+    background: #0d1330;
+}
+
+.menu a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+}
